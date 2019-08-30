@@ -9,7 +9,7 @@ Slack Handle: @ayivima
 ## DAYS AND PROGRESS
 --------------------
 
-The activities for each day can be accessed by navigating the side panel. I couldn't retrieve the days before Day 12.
+The activities for each day can be accessed by clicking the given day in the side panel. I couldn't retrieve the days before Day 12.
 
 
 ## SOME EXTRACURRICULAR ENDEAVOURS

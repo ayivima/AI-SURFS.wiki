@@ -1,6 +1,11 @@
 # 60 DAYS OF UDACITY PROGRESS REPORT
 -----------------------------------
 
+Name: Victor Mawusi Ayi
+
+Slack Handle: @ayivima
+
+
 ## DAYS AND PROGRESS
 --------------------
 

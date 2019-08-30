@@ -1,7 +1,4 @@
 
-DAY 12:
-=======
-
 ACTIVITIES
 ---------------------------------------------------------------------------------------------------------------
 ### HIGHLIGHT: BUILT A SINGLE-LAYER NEURAL NETWORK WHICH CLASSIFIES SHADES OF GREEN FROM NON-SHADES OF GREEN, WITH CORE PYTHON

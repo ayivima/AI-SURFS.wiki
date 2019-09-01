@@ -14,16 +14,3 @@ Code available here: https://github.com/ayivima/AI-SURFS/blob/master/Red_Green_B
 2. Work continues on matrix tools as usual: 
 Link here: https://github.com/ayivima/AI-SURFS/blob/master/Matrixtools/matrixtools.py
 
-
-REPO FOR 60DAYSOFUDACITY:
--------------------------
-https://github.com/ayivima/AI-SURFS/
-
-PROGRESS:
----------
-https://github.com/ayivima/AI-SURFS/blob/master/DAYS_PROGRESS
-
-
-ENCOURAGEMENTS
---------------
-Cheers to @Nirupama Singh, @Frida, @Lisa Crossman, @Nirupama Singh, @Stark, @Samuela Anastasi, @nabhanpv, @Nana Aba T, @geekykant, @Shaam, @EPR, @Anshu Trivedi, @George Christopoulos, @Vivank Sharma, @Heather A, @Joyce Obi, @Aditya kumar, @vivek, @Florence Njeri, @Jess, @J. Luis Samper, @gfred, @Erika Yoon.

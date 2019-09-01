@@ -16,17 +16,3 @@ Code available here: https://github.com/ayivima/AI-SURFS/blob/master/RGBYCM_Colo
 
 2. Work continues on matrix tools...
 
-
-
-REPO FOR 60DAYSOFUDACITY:
--------------------------
-https://github.com/ayivima/AI-SURFS/
-
-PROGRESS:
----------
-https://github.com/ayivima/AI-SURFS/blob/master/DAYS_PROGRESS
-
-
-ENCOURAGEMENTS
---------------
-Cheers to @Nirupama Singh, @Frida, @Lisa Crossman, @Stark, @Samuela Anastasi, @nabhanpv, @Nana Aba T, @geekykant, @Shaam, @EPR, @Anshu Trivedi, @George Christopoulos, @Vivank Sharma, @Heather A, @Joyce Obi, @Aditya kumar, @vivek, @Florence Njeri, @Jess, @J. Luis Samper, @gfred, @Erika Yoon.

@@ -18,12 +18,5 @@ notebook to github. https://github.com/ayivima/AI-SURFS/blob/master/Udacity_DL_W
 3. Resumed Pytorch tinkering :)
 
 
-REPO FOR 60DAYSOFUDACITY:
--------------------------
-https://github.com/ayivima/AI-SURFS/
 
-
-ENCOURAGEMENTS
---------------
-Cheers to @nabhanpv, @Nana Aba T, @geekykant, @Shaam, @EPR, @Anshu Trivedi, @George Christopoulos, @Vivank Sharma, @Heather A, @Joyce Obi, @Aditya Kumar, @vivek, @Florence Njeri, @Jess, @J. Luis Samper, , @gfred, @Erika Yoon. 
 

@@ -20,15 +20,3 @@ but for Laplace (or cofactor) expansion, for deriving the determinant
 to be used for calculating the inverse of a matrix.
 
 
-REPO FOR 60DAYSOFUDACITY:
--------------------------
-https://github.com/ayivima/AI-SURFS/
-
-PROGRESS:
----------
-https://github.com/ayivima/AI-SURFS/new/master/DAYS_PROGRESS
-
-
-ENCOURAGEMENTS
---------------
-Cheers to @Nirupama Singh, @Frida, @Lisa Crossman, @Nirupama Singh, @Stark, @Samuela Anastasi, @nabhanpv, @Nana Aba T, @geekykant, @Shaam, @EPR, @Anshu Trivedi, @George Christopoulos, @Vivank Sharma, @Heather A, @Joyce Obi, @Aditya kumar, @vivek, @Florence Njeri, @Jess, @J. Luis Samper, @gfred, @Erika Yoon.

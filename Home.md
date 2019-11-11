@@ -40,7 +40,7 @@ The activities for each day can be accessed by clicking the given day in the sid
 
 [A Red, Green, Blue, Yellow, Magenta, Cyan Triple Layer classifier demonstrated in core python]( https://github.com/ayivima/AI-SURFS/blob/master/RGBYCM_Color_Classifier/README.md)
 
-[A personal brief tutorial for Training a Network using PyTorch and the FashionMNIST dataset](https://github.com/ayivima/AI-SURFS/blob/master/FashionMNIST/Untitled.md)
+[A brief personal tutorial for Training a Network using PyTorch and the FashionMNIST dataset](https://github.com/ayivima/AI-SURFS/blob/master/FashionMNIST/Untitled.md)
 
 [A pytorch model staging for Xray Trial](https://github.com/ayivima/AI-SURFS/blob/master/xray/Starter_%20Novice%20AI%20xrays%20v3%20974b53f0-c%20f8d223.md)
 
